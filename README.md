@@ -7,4 +7,4 @@ Running Man
 
 
 P.S:
-This projects have been created following GameDev.TV's courses on Udemy
+These projects have been created following GameDev.TV's courses on Udemy
