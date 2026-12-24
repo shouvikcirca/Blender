@@ -2,7 +2,7 @@
 
 Running Man
 
-![Running_Man](demo/Running_Man.gif)
+![Running_Man](Demos/Running_Man.gif)
 
 
 
